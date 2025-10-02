@@ -1,0 +1,42 @@
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Trình phát nhạc.exe.config
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Trình phát nhạc.exe
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Trình phát nhạc.pdb
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuButton.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuPictureBox.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.csproj.AssemblyReference.cache
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.csproj.SuggestedBindingRedirects.cache
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình_phát_nhạc.Form1.resources
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình_phát_nhạc.Properties.Resources.resources
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.csproj.GenerateResource.cache
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.exe.licenses
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.csproj.CoreCompileInputs.cache
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.csproj.CopyComplete
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.exe
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.pdb
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuCircleProgress.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuFormDock.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuPages.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuShapes.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.1.5.3.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuImageButton.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuSlider.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuPanel.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuShadowPanel.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Newtonsoft.Json.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Newtonsoft.Json.pdb
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Newtonsoft.Json.xml
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\TagLibSharp.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\TagLibSharp.pdb
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\TagLibSharp.xml
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Interop.WMPLib.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\AxInterop.WMPLib.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Interop.WMPLib.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\AxInterop.WMPLib.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\obj\Debug\Trình phát nhạc.csproj.ResolveComReference.cache
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Bunifu.UI.WinForms.BunifuTextbox.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Microsoft.Win32.Registry.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\System.Security.AccessControl.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\System.Security.Principal.Windows.dll
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\Microsoft.Win32.Registry.xml
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\System.Security.AccessControl.xml
+D:\Code\C#\App\Trình phát nhạc\Trình phát nhạc\bin\Debug\System.Security.Principal.Windows.xml
